@@ -56,15 +56,15 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  siteName: 'Muhammad Fiaz',
-  domain: 'muhammadfiaz.com',
-  author: 'Muhammad Fiaz',
-  description: 'Full Stack developer creating useful & delightful web experiences. Exploring ML & AI.',
+  siteName: 'Vishal Gowlikar',
+  domain: 'vishalgowlikar.github.io',
+  author: 'Vishal Gowlikar',
+  description: 'Software Engineer | Full-Stack Developer | Passionate about building scalable web apps',
   about:
     'I am a Full Stack developer who loves creating new things. I spend my spare time building free apps & tools, and I am currently diving into Machine Learning & AI to expand my problem‑solving toolkit. Always open to collaboration & new challenges.',
-    author_img: 'https://avatars.githubusercontent.com/u/75434191?v=4',
+    author_img: '/vishal.jpeg',
     keywords: [
-    'Muhammad Fiaz',
+    'Vishal Gowlikar',
     'Full Stack Developer',
     'Portfolio',
     'Next.js',
@@ -76,40 +76,40 @@ export const siteConfig: SiteConfig = {
     'AI'
   ],
   ogImage: '/og.png',
-  twitterHandle: '@muhammadfiaz_',
+  twitterHandle: '@vishalGowlikar',
 
   theme: {
     default: 'dark',
     allowSystem: true,
   },
   links: {
-    website: 'https://muhammadfiaz.com',
-    github: 'https://github.com/muhammad-fiaz',
-    linkedin: 'https://www.linkedin.com/feed/',
-    tips: 'https://pay.muhammadfiaz.com',
-    email: 'mailto:contact@muhammadfiaz.com',
+    website: 'https://vishalGowlikar.com',
+    github: 'https://github.com/VishalGowlikar',
+    linkedin: 'https://www.linkedin.com/in/vishal-gowlikar2001/',
+    tips: 'https://pay.vishalGowlikar.com',
+    email: 'mailto:vishal188886@gmail.com',
   },
   social: [
-    { label: 'GitHub', url: 'https://github.com/muhammad-fiaz', icon: 'github' },
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/feed/', icon: 'linkedin' },
-    { label: 'Website', url: 'https://muhammadfiaz.com', icon: 'globe' },
-    { label: 'Tip', url: 'https://pay.muhammadfiaz.com', icon: 'coffee' },
+    { label: 'GitHub', url: 'https://github.com/VishalGowlikar', icon: 'github' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/vishal-gowlikar2001/', icon: 'linkedin' },
+    { label: 'Website', url: 'https://vishalgowlikar.com', icon: 'globe' },
+    { label: 'Tip', url: 'https://pay.vishalgowlikar.com', icon: 'coffee' },
   ],
   navigation: [
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Projects', href: '/projects' },
     { label: 'Posts', href: '/posts' },
-    { label: 'Chat', href: '/chat' },
+    { label: 'Experience', href: '/experience' },
     { label: 'Contact', href: '/contact' }
   ],
 
   
   seo: {
-    title: 'Muhammad Fiaz',
+    title: 'Vishal Gowlikar',
     description: 'Full Stack developer creating useful & delightful web experiences. Exploring ML & AI.',
     keywords: [
-      'Muhammad Fiaz',
+      'Vishal Gowlikar',
       'Full Stack Developer',
       'Portfolio',
       'Next.js',
@@ -120,9 +120,9 @@ export const siteConfig: SiteConfig = {
       'Machine Learning',
       'AI'
     ],
-    canonical: 'https://muhammadfiaz.com',
+    canonical: 'https://vishalgowlikar.com',
     image: '/og.png',
-    imageAlt: "Muhammad Fiaz - Full Stack Developer",
+    imageAlt: "Vishal Gowlikar - Full Stack Developer",
     locale: 'en-US',
     type: 'website',
     twitterCard: 'summary_large_image',

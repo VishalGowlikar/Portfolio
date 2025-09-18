@@ -25,8 +25,8 @@ export default function PrivacyPolicy() {
           <p className="text-sm text-muted-foreground mb-4">Last updated: August 20, 2025.</p>
 
           <p className="mb-4">
-            This Privacy Policy describes how muhammadfiaz.com and fiaz.dev
-            (collectively &#39;we&#39;, &#39;us&#39;, or &#39;Fiaz Technologies&#39;) collect,
+            This Privacy Policy describes how vishalgowlikar.com and fiaz.dev
+            (collectively &#39;we&#39;, &#39;us&#39;, or &#39;Vishal Gowlikar&#39;) collect,
             use, disclose, and protect personal information when you visit or
             use our portfolio and related services. By accessing or using our
             Sites, you acknowledge that you have read and understood this
@@ -34,12 +34,12 @@ export default function PrivacyPolicy() {
             described herein.
           </p>
           <p className="mb-4 text-sm">
-            This Policy also applies to muhammadfiaz.com, fiaz.dev and any
+            This Policy also applies to vishal Gowlikar.com, vishalgowlikar.dev and any
             other websites, domains, applications, services, products, or
-            digital properties owned, operated, or offered by Muhammad Fiaz
+            digital properties owned, operated, or offered by  vishal gowlikar
             (personally) or Fiaz Technologies. For clarity, references to
             &quot;we&quot;, &quot;us&quot; or &quot;our&quot; in this Policy include both
-            Muhammad Fiaz and Fiaz Technologies where applicable.
+            vishal gowlikar and Fiaz Technologies where applicable.
           </p>
 
           <p className="mb-2 text-sm font-medium">Minimal collection statement</p>
